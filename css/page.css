@@ -48,7 +48,7 @@ nav {
 }
 .nav-inner { height: 64px; display: flex; align-items: center; gap: 20px; }
 .brand { display: flex; color: var(--blue); margin-right: auto; }
-.wordmark { height: 15px; width: auto; display: block; }
+.wordmark { display: block; height: 36px; aspect-ratio: 202 / 216; background: currentColor; -webkit-mask: url(/images/coming-soon/herald-logo.svg) center / contain no-repeat; mask: url(/images/coming-soon/herald-logo.svg) center / contain no-repeat; }
 .nav-inner > a:not(.brand) { font-size: 14px; font-weight: 500; color: var(--ink); text-decoration: none; }
 .nav-inner > a:not(.brand):hover, .nav-inner > a[aria-current] { color: var(--blue); }
 
@@ -120,7 +120,7 @@ footer .wrap {
   font-size: 13px;
 }
 footer .brand { margin: 0; color: var(--offwhite); }
-footer .wordmark { height: 12px; }
+footer .wordmark { height: 30px; }
 .footer-links { display: flex; gap: 20px; }
 .footer-links a { color: var(--offwhite); text-decoration: none; opacity: 0.85; }
 .footer-links a:hover, .footer-links a[aria-current] { opacity: 1; text-decoration: underline; }
@@ -131,12 +131,12 @@ footer .wordmark { height: 12px; }
 }
 @media (max-width: 480px) {
   .nav-inner { gap: 12px; }
-  .nav-inner .wordmark { height: 11px; }
+  .nav-inner .wordmark { height: 32px; }
   .nav-inner > a:not(.brand) { font-size: 13px; }
 }
 @media (max-width: 350px) {
   .nav-inner { gap: 10px; }
-  .nav-inner .wordmark { height: 9px; }
+  .nav-inner .wordmark { height: 28px; }
 }
 @media print {
   nav, .cta { display: none; }

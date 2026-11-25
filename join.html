@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <title>Join Your Team — Gameday</title>
-  <meta name="description" content="Pick your player's walkout songs with Gameday." />
+  <title>Join Your Team — Herald</title>
+  <meta name="description" content="Pick your player's walkout songs with Herald." />
   <meta name="theme-color" content="#0064FF" />
   <!-- The light icon by default (and on dark tab bars); light tab bars get
        the dark icon. -->
@@ -15,8 +15,8 @@
   <meta name="robots" content="noindex" />
   <link rel="stylesheet" href="/fonts/fonts.css" />
   <style>
-    /* Shown when a team QR code is scanned on a phone without Gameday
-       (with Gameday installed, the link opens the app instead). The code
+    /* Shown when a team QR code is scanned on a phone without Herald
+       (with Herald installed, the link opens the app instead). The code
        comes from the address: /join/WX2HR5 (rewritten to this page by _redirects). */
     :root {
       --hero-blue: #0064FF;
@@ -55,8 +55,8 @@
 </head>
 <body>
   <main id="page">
-    <img class="badge" src="/images/gd-badge.svg" alt="Gameday" />
-    <h1 id="title">Join your team on Gameday</h1>
+    <img class="badge" src="/images/gd-badge.svg" alt="Herald" />
+    <h1 id="title">Join your team on Herald</h1>
     <p class="lede" id="lede">Pick your player's walkout songs, and they play at every at-bat.</p>
 
     <div class="code-card">
@@ -66,16 +66,16 @@
     </div>
 
     <ol>
-      <li><span>Get the free Gameday app.</span></li>
+      <li><span>Get the free Herald app.</span></li>
       <li><span>Open Settings, then tap <strong>Join a Team as a Family</strong>.</span></li>
       <li><span>Enter the code above, or scan your coach's QR code from inside the app.</span></li>
     </ol>
 
-    <a class="store" id="store" href="" hidden>Get Gameday</a>
+    <a class="store" id="store" href="" hidden>Get Herald</a>
   </main>
 
   <script>
-    // Where "Get Gameday" goes. Empty until the app is in the App Store;
+    // Where "Get Herald" goes. Empty until the app is in the App Store;
     // set it to the App Store (or public TestFlight) link to show the button.
     const APP_STORE_URL = "";
 
@@ -90,7 +90,7 @@
     } else {
       document.getElementById("page").classList.add("invalid");
       document.getElementById("title").textContent = "This invite link isn't complete";
-      document.getElementById("lede").textContent = "Ask your coach for the team code, then enter it in the Gameday app under Settings › Join a Team as a Family.";
+      document.getElementById("lede").textContent = "Ask your coach for the team code, then enter it in the Herald app under Settings › Join a Team as a Family.";
     }
 
     if (APP_STORE_URL) {
