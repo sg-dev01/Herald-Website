@@ -179,3 +179,19 @@ document.querySelectorAll('.faq-question').forEach(btn => {
     new IntersectionObserver(([e]) => (e.isIntersecting ? start() : stop()), { threshold: 0.3 }).observe(el);
   });
 })();
+
+// Team Station cards: fill each with its roster's names, a row per name,
+// repeated along the row (Figma: TeamStation).
+document.querySelectorAll('.station-names[data-names]').forEach(el => {
+  const names = el.dataset.names.split(',');
+  const rows = document.createElement('div');
+  rows.className = 'station-rows';
+  el.appendChild(rows);
+  for (let row = 0; row < 18; row++) {
+    const name = names[row % names.length];
+    const line = document.createElement('span');
+    line.textContent = Array(8).fill(name).join('  ');
+    line.style.marginLeft = `${-((row * 37) % 120)}px`;
+    rows.appendChild(line);
+  }
+});

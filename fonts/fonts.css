@@ -30,3 +30,10 @@
   font-display: swap;
   src: url('/fonts/Yellowtail-Regular.ttf') format('truetype');
 }
+@font-face {
+  font-family: 'Just Another Hand';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('/fonts/JustAnotherHand-Regular.ttf') format('truetype');
+}
