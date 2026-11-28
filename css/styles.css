@@ -167,7 +167,8 @@ nav {
   margin-right: auto;
 }
 
-.logo-badge { width: 20px; height: 24px; flex-shrink: 0; fill: var(--hero-blue); }
+/* The Herald logo (images/herald-logo.svg): 202 × 215. */
+.logo-mark { width: 50px; height: 53px; flex-shrink: 0; fill: var(--hero-blue); }
 
 .nav-links { display: flex; gap: 28px; list-style: none; }
 .nav-links a {
@@ -1059,7 +1060,7 @@ section { padding: 112px var(--gutter); }
   overflow: hidden;
 }
 
-.cta-badge { width: 44px; height: 53px; fill: white; margin-bottom: 20px; }
+.cta-badge { width: 96px; height: 102px; fill: white; margin-bottom: 20px; }
 
 .cta-title {
   font-family: var(--font-display);
@@ -1105,7 +1106,7 @@ footer {
   margin-bottom: 8px;
 }
 
-.footer-logo .logo-badge { width: 16px; height: 20px; }
+.footer-logo .logo-mark { width: 44px; height: 47px; }
 
 .footer-tagline { font-size: 14px; color: var(--gray-600); margin-bottom: 20px; }
 
