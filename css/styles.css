@@ -169,6 +169,7 @@ nav {
 
 /* The Herald logo (images/herald-logo.svg): 202 × 215. */
 .logo-mark { width: 50px; height: 53px; flex-shrink: 0; fill: var(--hero-blue); }
+.nav-logo .logo-mark { fill: var(--black); }
 
 .nav-links { display: flex; gap: 28px; list-style: none; }
 .nav-links a {
