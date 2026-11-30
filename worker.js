@@ -12,7 +12,7 @@ export default {
   },
 };
 
-async function subscribe(request) {
+export async function subscribe(request) {
   const form = await request.formData();
   const email = String(form.get("email_address") ?? "").trim();
   // Only bots fill in the hidden field; let them think it worked.

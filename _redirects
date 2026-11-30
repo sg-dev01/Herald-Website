@@ -1,4 +1,4 @@
-# Cloudflare Pages.
+# Read by Cloudflare (Workers static assets, or Pages).
 
 # Until the full site launches, gameherald.app shows the coming-soon page.
 # Delete this rule to put index.html live.

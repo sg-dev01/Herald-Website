@@ -4,3 +4,4 @@
 .DS_Store
 worker.js
 wrangler.jsonc
+functions

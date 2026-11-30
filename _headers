@@ -1,4 +1,4 @@
-# Cloudflare Pages. iOS reads this file to decide which links open Gameday;
+# iOS reads this file to decide which links open Herald;
 # it must be JSON, served over HTTPS with no redirect.
 /.well-known/apple-app-site-association
   Content-Type: application/json
@@ -6,3 +6,19 @@
 # Images for emails: reachable by link, kept out of search results.
 /images/email/*
   X-Robots-Tag: noindex
+
+# An old drawing page. (coming-soon has a canonical tag instead: "/" is
+# rewritten to it, so a noindex here could hide the home page.)
+/hypecall-preview
+  X-Robots-Tag: noindex
+
+# Versioned by name or rarely changed.
+/fonts/*
+  Cache-Control: public, max-age=31536000, immutable
+/images/*
+  Cache-Control: public, max-age=86400
+
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Strict-Transport-Security: max-age=31536000
