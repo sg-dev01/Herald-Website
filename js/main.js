@@ -14,23 +14,6 @@ document.querySelectorAll('.faq-question').forEach(btn => {
   });
 });
 
-// Pricing monthly / annual toggle
-(function () {
-  const paidPlan = document.getElementById('paid-plan');
-  const toggle = document.getElementById('pricing-toggle');
-  const amount = document.getElementById('pricing-amount');
-  const period = document.getElementById('pricing-period');
-  if (!paidPlan || !toggle || !amount || !period) return;
-
-  toggle.addEventListener('click', () => {
-    const isAnnual = paidPlan.classList.toggle('annual');
-    toggle.setAttribute('aria-pressed', String(isAnnual));
-    toggle.setAttribute('aria-label', isAnnual ? 'Switch to monthly billing' : 'Switch to yearly billing');
-    amount.textContent = isAnnual ? '$49.99' : '$4.99';
-    period.textContent = isAnnual ? '/year' : '/month';
-  });
-})();
-
 // Team color swatches tint the glow and swap the Team Detail screenshot;
 // the sun/moon button flips the section (and screenshots) between dark and light.
 (function () {
