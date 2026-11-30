@@ -7,11 +7,6 @@
 /images/email/*
   X-Robots-Tag: noindex
 
-# An old drawing page. (coming-soon has a canonical tag instead: "/" is
-# rewritten to it, so a noindex here could hide the home page.)
-/hypecall-preview
-  X-Robots-Tag: noindex
-
 # Versioned by name or rarely changed.
 /fonts/*
   Cache-Control: public, max-age=31536000, immutable
